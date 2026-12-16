@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Into the Echoside | Play Free • Windows, Mac, Android &amp; iOS</title>
 <meta name="theme-color" content="#10070f">
-<meta name="description" content="Play Into the Echoside in your browser on iPhone and iPad or download the game for Windows, Mac and Android. Build your deck in the Dark Carnival, take on AI rivals or play with friends online, on LAN or on one screen.">
+<meta name="description" content="Play Into the Echoside free in your browser on desktop, phone or tablet. No installation required. Or download the game for Windows, Mac and Android.">
 <meta property="og:title" content="Into the Echoside • Deck Building Game">
 <meta property="og:description" content="Play for free on Windows, Mac, Android or in your browser.">
 <meta property="og:image" content="https://d1inthechamber.github.io/echoside/poster.jpg">
@@ -24,11 +24,12 @@
       <div class="subtitle">Deck Building Game</div>
       <p class="intro">Build your crew. Stomp your rivals.<br>Rule the Dark Carnival.</p>
       <div class="platforms" aria-label="Choose a platform">
-        <a id="get" aria-label="Download for Windows" data-system="win" class="get" href="https://github.com/d1inthechamber/echoside/releases/latest/download/IntoTheEchoside-Setup.exe" download="IntoTheEchoside-Setup.exe" data-info="Free · Windows 10+ · 64-bit · 369 MB · v1.9.24"><span>Windows</span></a>
+        <a class="get" aria-label="Play in browser" data-system="web" href="play/"><svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" fill="currentColor"><path d="M6 3L21 12 6 21Z"/></svg><span>Play in browser</span></a>
+        <p class="file">Free · No install · About 259 MB on first play</p>
+        <span>Download</span>
+        <a id="get" aria-label="Download for Windows" data-system="win" href="https://github.com/d1inthechamber/echoside/releases/latest/download/IntoTheEchoside-Setup.exe" download="IntoTheEchoside-Setup.exe" data-info="Free · Windows 10+ · 64-bit · 369 MB · v1.9.24"><span>Windows</span></a>
         <a aria-label="Download for Mac, preview ZIP" data-system="mac" href="https://github.com/d1inthechamber/echoside/releases/download/v1.9.24-ports.1/IntoTheEchoside-Mac.zip" download="IntoTheEchoside-Mac.zip" data-info="Preview · Intel &amp; Apple silicon · ZIP · 288 MB"><span>Mac</span></a>
         <a aria-label="Download for Android, preview APK" data-system="android" href="https://github.com/d1inthechamber/echoside/releases/download/v1.9.24-ports.1/IntoTheEchoside-Android.apk" download="IntoTheEchoside-Android.apk" data-info="Preview · Android 8+ · ARM64 · APK · 276 MB"><span>Android</span></a>
-        <a aria-label="Play in browser on iPhone, iPad or desktop" data-system="web" href="play/" data-info="Preview · Turn sideways on phones · Wi-Fi recommended"><span>iPhone / iPad &amp; Web</span></a>
-        <p class="file">Free · Windows 10+ · 64-bit · 369 MB · v1.9.24</p>
       </div>
       <a id="watch" href="https://youtu.be/rceKQ4EK1WU" target="_blank" rel="noopener noreferrer" style="text-decoration:none">
         <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M15 11l10 7-10 7z"/></svg>
@@ -54,9 +55,13 @@
   <section id="help">
     <p class="eyebrow">Getting started</p>
     <h2>How to play</h2>
-    <details open><summary>Which version should I use?</summary>
-      <p><strong>Windows</strong> · You’ll need a 64-bit PC running Windows 10 or later and 2 GB of free space. Select <strong>Download for Windows</strong> above. Open <strong>IntoTheEchoside-Setup.exe</strong>, select <strong>Install</strong>, then <strong>Finish</strong>. That’s the only file you need.</p>
-      <p>Windows may show an unknown publisher warning because this installer is unsigned.</p>
+    <details open><summary>Can I play without installing anything?</summary>
+      <p>Yes. Select <a href="play/">Play in browser</a> on your computer, phone or tablet. The first load downloads about 259 MB, so Wi-Fi is recommended. Turn your phone sideways, tap to start and keep the game tab open.</p>
+      <p>Play solo against AI, share a screen with Pass &amp; Play or join a friend through Online Duel. LAN and voice chat require an installed copy.</p>
+    </details>
+    <details><summary>How do I install on Windows?</summary>
+      <p>Choose <strong>Windows</strong> under Download for a 64-bit PC running Windows 10 or later with 2 GB free. Open <strong>IntoTheEchoside-Setup.exe</strong>, select <strong>Install</strong>, then <strong>Finish</strong>.</p>
+      <p>The Windows installer is unsigned. If Windows shows a protection or unknown publisher warning, close the installer and <a href="play/">play in your browser</a>.</p>
     </details>
     <details id="mobile"><summary>How do I play on my phone, tablet or Mac?</summary>
       <p><strong>iPhone and iPad</strong> · Open <a href="play/">Play in browser</a> in Safari, turn your device sideways and tap to start. The full game downloads about 259 MB. Use Wi-Fi and keep the game tab open.</p>
@@ -87,15 +92,6 @@
 <script>
 const get = document.querySelector('#get');
 if (location.protocol === 'file:') get.href = '../Download-1.9.24/IntoTheEchoside-Setup.exe';
-const platform = /Android/i.test(navigator.userAgent) ? 'android' : /Win/.test(navigator.platform) ? 'win' : 'web';
-const primary = document.querySelector('[data-system="'+platform+'"]');
-get.classList.remove('get');
-primary.classList.add('get');
-primary.querySelector('span').textContent = platform==='web' ? 'Play in browser' : 'Download for '+primary.textContent.trim();
-if(platform==='web') document.querySelector('.intro').innerHTML='Build your crew. Stomp your rivals.<br>Play on iPhone, iPad or desktop.';
-document.querySelector('.file').textContent = primary.dataset.info;
-const firstHelp = document.querySelector('details');
-if(platform !== 'win'){ firstHelp.open = false; document.getElementById('mobile').open = true; }
 const viewer = document.querySelector('#viewer'), still = viewer.querySelector('img');
 document.querySelectorAll('[data-shot]').forEach(b => b.onclick = () => {
   still.src = b.dataset.shot;
