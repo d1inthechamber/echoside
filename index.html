@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Into the Echoside | Free Windows Download</title>
+<meta name="theme-color" content="#10070f">
+<meta name="description" content="Download Into the Echoside for Windows. Build your deck in the Dark Carnival, take on AI rivals or play with friends online, on LAN or on one PC.">
+<meta property="og:title" content="Into the Echoside • Deck Building Game">
+<meta property="og:description" content="Play for free on Windows. Watch the trailer or download the game.">
+<meta property="og:image" content="https://d1inthechamber.github.io/echoside/poster.jpg">
+<meta property="og:url" content="https://d1inthechamber.github.io/echoside/">
+<link rel="icon" href="skull.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="download" aria-label="Download the game">
+  <div class="stage">
+    <div class="art" aria-hidden="true"></div>
+    <div id="embers" aria-hidden="true"></div>
+    <div class="content">
+      <h1><img src="logo.webp" alt="Into the Echoside" width="1200" height="462" fetchpriority="high"></h1>
+      <div class="subtitle">Deck Building Game</div>
+      <p class="intro">Build your crew. Stomp your rivals.<br>Rule the Dark Carnival.</p>
+      <a id="get" class="get" href="https://github.com/d1inthechamber/echoside/releases/latest/download/IntoTheEchoside-Setup.exe" download="IntoTheEchoside-Setup.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>
+        Download for Windows
+      </a>
+      <p class="file">Free <i></i> 64-bit <i></i> 369 MB <i></i> v1.9.24</p>
+      <a id="watch" href="https://youtu.be/rceKQ4EK1WU" target="_blank" rel="noopener noreferrer" style="text-decoration:none">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M15 11l10 7-10 7z"/></svg>
+        Watch trailer <span>on YouTube ↗</span>
+      </a>
+    </div>
+  </div>
+  <nav aria-label="Game information">
+    <span></span><a href="#game">Gameplay</a><img src="skull.webp" height="66" width="66" alt=""><a href="#help">How to play</a><span></span>
+  </nav>
+</section>
+<div class="lower">
+  <section id="game">
+    <p class="eyebrow">Inside the box</p>
+    <h2>Take a seat at the table</h2>
+    <p class="lead">Spend Karma to build your deck. Save a Stomp to shut down a rival’s big play. When the last Epic is bought, the player with the most Gathering Points wins.</p>
+    <div class="shots">
+      <button type="button" data-shot="gallery.webp" aria-haspopup="dialog"><img src="gallery.webp" width="1600" height="900" loading="lazy" alt="Cards laid out in the Gallery on the Original board"><span>Build your deck</span></button>
+      <button type="button" data-shot="stomp.webp" aria-haspopup="dialog"><img src="stomp.webp" width="1600" height="900" loading="lazy" alt="A clown shoe breaks through a shield on the Oracle board"><span>Break a shield</span></button>
+      <button type="button" data-shot="epic.webp" aria-haspopup="dialog"><img src="epic.webp" width="1600" height="900" loading="lazy" alt="Shaggy 2 Dope joins your deck on the Inferno board"><span>Claim an Epic</span></button>
+    </div>
+  </section>
+  <section id="help">
+    <p class="eyebrow">Getting started</p>
+    <h2>How to play</h2>
+    <details open><summary>How do I install the game?</summary>
+      <p>You’ll need a 64-bit PC running Windows 10 or later and 2 GB of free space. Select <strong>Download for Windows</strong> above. Open <strong>IntoTheEchoside-Setup.exe</strong>, select <strong>Install</strong>, then <strong>Finish</strong>. That’s the only file you need.</p>
+      <p>Windows may show an unknown publisher warning because this installer is unsigned.</p>
+    </details>
+    <details><summary>Where should I start?</summary>
+      <p>Choose <strong>Learn → Tutorial</strong> to play your first turn. Then choose <strong>Play vs AI</strong> to face one to three rivals. Choose <strong>Regular</strong> for the original deck or <strong>Expanded</strong> for 20 extra cards.</p>
+    </details>
+    <details><summary>How do I play with a friend online?</summary>
+      <p>Use the same game version on both PCs. Both players choose <strong>Multiplayer → Online Duel</strong>. One of you selects <strong>Host Private</strong> and shares the table code. The other selects <strong>Join by Code</strong> and enters it.</p>
+    </details>
+    <details><summary>Can we play on the same Wi-Fi?</summary>
+      <p>Yes. Up to four players can share a table on a trusted local network. Use the same game version and open <strong>Multiplayer</strong> on every PC.</p>
+      <p><strong>Host</strong> — Choose <strong>Host LAN</strong>, set the seats and select <strong>Open Table</strong>. Share the six digits on your screen.</p>
+      <p><strong>Friends</strong> — Choose <strong>Join LAN</strong>, enter the code and select <strong>Join Table</strong>. If the table doesn’t appear, enter the host address shown below your friend’s code.</p>
+    </details>
+    <details><summary>Can two people share one PC?</summary><p>Choose <strong>Multiplayer → Pass &amp; Play</strong>. Take turns at the same screen and let your friend take over before revealing their hand.</p></details>
+  </section>
+</div>
+</main>
+<footer><span>Digital adaptation by <strong>d1theonly</strong></span><a href="#download">Back to download ↑</a></footer>
+<dialog aria-label="Game media" id="viewer">
+  <button type="button" id="close" aria-label="Close">×</button>
+  <img hidden alt="">
+</dialog>
+<script>
+const get = document.querySelector('#get');
+if (location.protocol === 'file:') get.href = '../Download-1.9.24/IntoTheEchoside-Setup.exe';
+const viewer = document.querySelector('#viewer'), still = viewer.querySelector('img');
+document.querySelectorAll('[data-shot]').forEach(b => b.onclick = () => {
+  still.src = b.dataset.shot;
+  still.alt = b.querySelector('img').alt;
+  still.hidden = false;
+  viewer.showModal();
+});
+viewer.querySelector('#close').onclick = () => viewer.close();
+viewer.onclick = e => { if(e.target === viewer) viewer.close(); };
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const embers = document.querySelector('#embers');
+  for(let i=0; i<32; i++) {
+    const spark = document.createElement('i');
+    spark.style.cssText = 'left:'+Math.random()*100+'%;animation-delay:-'+Math.random()*14+'s;animation-duration:'+(7+Math.random()*7)+'s';
+    embers.append(spark);
+  }
+}
+</script>
+</body>
+</html>
+
+
+
+
