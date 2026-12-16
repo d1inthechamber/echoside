@@ -1,0 +1,1468 @@
+{
+  "cards": [
+    {
+      "id": "a001",
+      "name": "Hound Dogs",
+      "type": "Starter",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a002",
+      "name": "Ninja",
+      "type": "Starter",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a003",
+      "name": "Juggalo — Psychopathic",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a004",
+      "name": "Juggalo — Dark Carnival",
+      "type": "Dark Carnival",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a005",
+      "name": "Juggalo — Underground",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a006",
+      "name": "Rittz",
+      "type": "Underground",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a007",
+      "name": "Myzery",
+      "type": "Underground",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a008",
+      "name": "Juggalo Spirits",
+      "type": "Dark Carnival",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a009",
+      "name": "Hype Man",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a010",
+      "name": "Blahzay Rose",
+      "type": "Psychopathic",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a011",
+      "name": "Big Hoodoo",
+      "type": "Psychopathic",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a012",
+      "name": "Whitney Peyton",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a013",
+      "name": "Inner City Posse",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a014",
+      "name": "Hed PE",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a015",
+      "name": "Ali Baba",
+      "type": "Dark Carnival",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a016",
+      "name": "Dayton Family",
+      "type": "Underground",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a017",
+      "name": "Jumpsteady",
+      "type": "Psychopathic",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a018",
+      "name": "Willoughby Rags",
+      "type": "Dark Carnival",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a019",
+      "name": "Jelly Roll",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a020",
+      "name": "Hype Man",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a021",
+      "name": "Mike E. Clark",
+      "type": "Psychopathic",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "a022",
+      "name": "Homies",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "a023",
+      "name": "Halloween Head",
+      "type": "Fiend",
+      "cost": 4,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a024",
+      "name": "Shaggy 2 Dope",
+      "type": "Epic",
+      "cost": 11,
+      "gp": 5,
+      "effectVerified": false
+    },
+    {
+      "id": "a025",
+      "name": "Jamie Madrox",
+      "type": "Epic",
+      "cost": 11,
+      "gp": 5,
+      "effectVerified": false
+    },
+    {
+      "id": "a026",
+      "name": "Dark Lotus",
+      "type": "Epic",
+      "cost": 10,
+      "gp": 4,
+      "effectVerified": false
+    },
+    {
+      "id": "a027",
+      "name": "Monoxide",
+      "type": "Epic",
+      "cost": 12,
+      "gp": 5,
+      "effectVerified": false
+    },
+    {
+      "id": "a028",
+      "name": "Riddle Box",
+      "type": "Epic",
+      "cost": 10,
+      "gp": 4,
+      "effectVerified": false
+    },
+    {
+      "id": "a029",
+      "name": "Carnival of Carnage",
+      "type": "Epic",
+      "cost": 12,
+      "gp": 5,
+      "effectVerified": false
+    },
+    {
+      "id": "a030",
+      "name": "Anybody Killa",
+      "type": "Epic",
+      "cost": 9,
+      "gp": 4,
+      "effectVerified": false
+    },
+    {
+      "id": "a031",
+      "name": "Tech N9ne",
+      "type": "Epic",
+      "cost": 10,
+      "gp": 4,
+      "effectVerified": false
+    },
+    {
+      "id": "a032",
+      "name": "Ringmaster",
+      "type": "Epic",
+      "cost": 11,
+      "gp": 5,
+      "effectVerified": false
+    },
+    {
+      "id": "a033",
+      "name": "Violent J",
+      "type": "Epic",
+      "cost": 12,
+      "gp": 5,
+      "effectVerified": false
+    },
+    {
+      "id": "a034",
+      "name": "Blaze",
+      "type": "Epic",
+      "cost": 9,
+      "gp": 4,
+      "effectVerified": false
+    },
+    {
+      "id": "a035",
+      "name": "The Great Milenko",
+      "type": "Epic",
+      "cost": 9,
+      "gp": 4,
+      "effectVerified": false
+    },
+    {
+      "id": "a036",
+      "name": "Southwest Voodoo",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a037",
+      "name": "Gathering of the Juggalos",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a038",
+      "name": "Night of the Axe",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a039",
+      "name": "Pendulum's Promise",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a040",
+      "name": "Hokus Pokus",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a041",
+      "name": "Still Stabbin'",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a042",
+      "name": "If I Was King",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a043",
+      "name": "Picker Forest",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a044",
+      "name": "Gang Related",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a045",
+      "name": "Ringmaster's Word",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a046",
+      "name": "My Shine",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a047",
+      "name": "Hallowicked",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a048",
+      "name": "Multiple Myselves",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a049",
+      "name": "Clown Love",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a050",
+      "name": "Joke Ya Mind",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a051",
+      "name": "Clown Love",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a052",
+      "name": "Joker's Wild",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a053",
+      "name": "Joke Ya Mind",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a054",
+      "name": "Black Crows",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a055",
+      "name": "Still Stabbin'",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a056",
+      "name": "Lil Somethin' Somethin'",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a057",
+      "name": "Lil Somethin' Somethin'",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a058",
+      "name": "Southwest Voodoo",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a059",
+      "name": "Chicken Huntin'",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a060",
+      "name": "Hatchetman",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a061",
+      "name": "Chicken Huntin'",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a062",
+      "name": "Clown Love",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a063",
+      "name": "Into the Light",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a064",
+      "name": "Thy Unveiling",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a065",
+      "name": "Joker's Wild",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a066",
+      "name": "Black Crows",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "a067",
+      "name": "Flavor Back",
+      "type": "Back",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b001",
+      "name": "Pit Demoness",
+      "type": "Fiend",
+      "cost": 2,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b002",
+      "name": "Drainer Road Monks",
+      "type": "Fiend",
+      "cost": 2,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b003",
+      "name": "Drainer Road Monks",
+      "type": "Fiend",
+      "cost": 2,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b004",
+      "name": "My Axe",
+      "type": "Item",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b005",
+      "name": "Mr. Happy",
+      "type": "Fiend",
+      "cost": 4,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b006",
+      "name": "Killer Carnie",
+      "type": "Dark Carnival",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b007",
+      "name": "Killer Carnie",
+      "type": "Dark Carnival",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b008",
+      "name": "Mr. Rotten Treats",
+      "type": "Fiend",
+      "cost": 5,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b009",
+      "name": "Natalie the Ring Girl",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b010",
+      "name": "The Killjoy Club",
+      "type": "Psychopathic",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b011",
+      "name": "Wizard of the Hood",
+      "type": "Dark Carnival",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b012",
+      "name": "Psychopathic Soldiers",
+      "type": "Psychopathic",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b013",
+      "name": "The Wraith",
+      "type": "Dark Carnival",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b014",
+      "name": "Ice Lich",
+      "type": "Fiend",
+      "cost": 3,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b015",
+      "name": "Ol' Evil Eye",
+      "type": "Fiend",
+      "cost": 5,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b016",
+      "name": "Soopa Ninjas",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b017",
+      "name": "DJ Clay",
+      "type": "Psychopathic",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b018",
+      "name": "Marvelous Missing Link: Found",
+      "type": "Dark Carnival",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b019",
+      "name": "Amy in the Attic",
+      "type": "Dark Carnival",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b020",
+      "name": "Bodyguard",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b021",
+      "name": "Vanilla Ice",
+      "type": "Underground",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b022",
+      "name": "Juggalo Juice",
+      "type": "Item",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b023",
+      "name": "Backstage Pass",
+      "type": "Item",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b024",
+      "name": "Psychopathic Soldiers",
+      "type": "Psychopathic",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b025",
+      "name": "Prom Queen",
+      "type": "Fiend",
+      "cost": 4,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b026",
+      "name": "Cemetery Girl",
+      "type": "Fiend",
+      "cost": 5,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b027",
+      "name": "Pumpkin Carver",
+      "type": "Fiend",
+      "cost": 6,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b028",
+      "name": "Pumpkin Carver",
+      "type": "Fiend",
+      "cost": 6,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b029",
+      "name": "Hatchetman Charm",
+      "type": "Item",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b030",
+      "name": "Mad Professor",
+      "type": "Fiend",
+      "cost": 5,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b031",
+      "name": "Weed Man",
+      "type": "Underground",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b032",
+      "name": "Backstage Pass",
+      "type": "Item",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b033",
+      "name": "The Loons",
+      "type": "Dark Carnival",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b034",
+      "name": "Moon Glorious",
+      "type": "Dark Carnival",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b035",
+      "name": "JCW Wrestlers",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b036",
+      "name": "Dope DOD",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b037",
+      "name": "Da Mafia 6ix",
+      "type": "Underground",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b038",
+      "name": "Superballs",
+      "type": "Dark Carnival",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b039",
+      "name": "Toy Box",
+      "type": "Item",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b040",
+      "name": "The Raven's Mirror",
+      "type": "Item",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b041",
+      "name": "Ringmaster's Hat",
+      "type": "Item",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b042",
+      "name": "Marvelous Missing Link Mask",
+      "type": "Item",
+      "cost": 8,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "b043",
+      "name": "Gravedigger's Shovel",
+      "type": "Item",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b044",
+      "name": "Murda Cloak",
+      "type": "Item",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b045",
+      "name": "JCW Wrestlers",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b046",
+      "name": "Street Team",
+      "type": "Psychopathic",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b047",
+      "name": "Soopa Ninjas",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b048",
+      "name": "Fortune Teller",
+      "type": "Dark Carnival",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b049",
+      "name": "Soopa Soaka",
+      "type": "Item",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b050",
+      "name": "Homies",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b051",
+      "name": "Homies",
+      "type": "Psychopathic",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b052",
+      "name": "Black-Eyed Children",
+      "type": "Fiend",
+      "cost": 3,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b053",
+      "name": "Fortune Teller",
+      "type": "Dark Carnival",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b054",
+      "name": "The Witch",
+      "type": "Fiend",
+      "cost": 6,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b055",
+      "name": "Damien",
+      "type": "Fiend",
+      "cost": 4,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b056",
+      "name": "Bodyguard",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b057",
+      "name": "The Dead One",
+      "type": "Fiend",
+      "cost": 3,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b058",
+      "name": "Legz Diamond",
+      "type": "Psychopathic",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b059",
+      "name": "Mr. White Suit",
+      "type": "Dark Carnival",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b060",
+      "name": "Dead Body Man",
+      "type": "Fiend",
+      "cost": 7,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b061",
+      "name": "Groupies",
+      "type": "Underground",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b062",
+      "name": "Young Wicked",
+      "type": "Psychopathic",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b063",
+      "name": "Madchild",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b064",
+      "name": "Boogie Man",
+      "type": "Fiend",
+      "cost": 8,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b065",
+      "name": "The Amazing Jeckel Brothers",
+      "type": "Dark Carnival",
+      "cost": 8,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "b066",
+      "name": "Cartoon Nightmares",
+      "type": "Dark Carnival",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b067",
+      "name": "Kottonmouth Kings",
+      "type": "Underground",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b068",
+      "name": "Crystal Ball",
+      "type": "Item",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b069",
+      "name": "The Mighty Death Pop!",
+      "type": "Dark Carnival",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b070",
+      "name": "Pit Demoness",
+      "type": "Fiend",
+      "cost": 2,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b071",
+      "name": "Entourage",
+      "type": "Underground",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b072",
+      "name": "Boondox",
+      "type": "Underground",
+      "cost": 8,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "b073",
+      "name": "Entourage",
+      "type": "Underground",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b074",
+      "name": "Wicked Clownz",
+      "type": "Dark Carnival",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b075",
+      "name": "Cartoon Nightmares",
+      "type": "Dark Carnival",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b076",
+      "name": "Marvelous Missing Link: Lost",
+      "type": "Dark Carnival",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b077",
+      "name": "Wicked Clownz",
+      "type": "Dark Carnival",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b078",
+      "name": "Chuck the Chainsaw",
+      "type": "Item",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b079",
+      "name": "Bang! Pow! Boom!",
+      "type": "Dark Carnival",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b080",
+      "name": "Wolfpac",
+      "type": "Underground",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b081",
+      "name": "K.G. Kevin Gill",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b082",
+      "name": "K.G. Kevin Gill",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b083",
+      "name": "Axe Murder Boyz",
+      "type": "Psychopathic",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b084",
+      "name": "Rude Boy",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b085",
+      "name": "GWAR",
+      "type": "Underground",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b086",
+      "name": "Psychopathic Rydas",
+      "type": "Psychopathic",
+      "cost": 8,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "b087",
+      "name": "Sugar Slam",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b088",
+      "name": "Vera Lee",
+      "type": "Dark Carnival",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b089",
+      "name": "Weed Man",
+      "type": "Underground",
+      "cost": 2,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b090",
+      "name": "Billy Bill",
+      "type": "Psychopathic",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b091",
+      "name": "My Axe",
+      "type": "Item",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b092",
+      "name": "The Wraith's Tome",
+      "type": "Item",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "b093",
+      "name": "Ice Lich",
+      "type": "Fiend",
+      "cost": 3,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b094",
+      "name": "Black-Eyed Children",
+      "type": "Fiend",
+      "cost": 3,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "b095",
+      "name": "Flying Guillotine",
+      "type": "Item",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "b096",
+      "name": "Main Back",
+      "type": "Back",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c001",
+      "name": "Geto Boys",
+      "type": "Underground",
+      "cost": 8,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "c002",
+      "name": "Bowling Balls",
+      "type": "Item",
+      "cost": 2,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "c003",
+      "name": "Crystal Skull",
+      "type": "Item",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c004",
+      "name": "Roxie Carol",
+      "type": "Fiend",
+      "cost": 6,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c005",
+      "name": "Shadow Demon",
+      "type": "Fiend",
+      "cost": 7,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c006",
+      "name": "The Monster",
+      "type": "Fiend",
+      "cost": 4,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c007",
+      "name": "Electric Witch",
+      "type": "Fiend",
+      "cost": 3,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c008",
+      "name": "Lyte",
+      "type": "Psychopathic",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c009",
+      "name": "Lyrikal Snuff Productions",
+      "type": "Underground",
+      "cost": 6,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c010",
+      "name": "Necro",
+      "type": "Underground",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c011",
+      "name": "CES Cru",
+      "type": "Underground",
+      "cost": 4,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "c012",
+      "name": "The Shaggy Show",
+      "type": "Flavor",
+      "cost": 0,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c013",
+      "name": "The Lotus Cross",
+      "type": "Item",
+      "cost": 7,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c014",
+      "name": "Golden Goldies",
+      "type": "Psychopathic",
+      "cost": 4,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c015",
+      "name": "Zug Izland",
+      "type": "Psychopathic",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c016",
+      "name": "Opaque Brotherhood",
+      "type": "Fiend",
+      "cost": 8,
+      "gp": 0,
+      "effectVerified": false
+    },
+    {
+      "id": "c017",
+      "name": "Soopa Villainz",
+      "type": "Psychopathic",
+      "cost": 8,
+      "gp": 3,
+      "effectVerified": false
+    },
+    {
+      "id": "c018",
+      "name": "Lil Wyte",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    },
+    {
+      "id": "c019",
+      "name": "Project Born",
+      "type": "Underground",
+      "cost": 3,
+      "gp": 1,
+      "effectVerified": false
+    },
+    {
+      "id": "c020",
+      "name": "In Yo Face",
+      "type": "Underground",
+      "cost": 5,
+      "gp": 2,
+      "effectVerified": false
+    }
+  ]
+}
