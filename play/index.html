@@ -92,7 +92,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   'use strict';
   const byId = id => document.getElementById(id);
   const canvas = byId('unity-canvas'), cover = byId('cover');
-  const config = {"arguments":[],"companyName":"d1theonly","productName":"Into the Echoside","productVersion":"1.9.25","streamingAssetsUrl":"StreamingAssets","fullscreenElementID":"unity-fullscreen-container","frameworkUrl":"Build/E1925.framework.js.unityweb","codeUrl":"Build/E1925.wasm.unityweb","dataUrl":"Build/E1925.data.unityweb"};
+  const config = {"arguments":[],"companyName":"d1theonly","productName":"Into the Echoside","productVersion":"1.9.25","streamingAssetsUrl":"StreamingAssets","fullscreenElementID":"unity-fullscreen-container","frameworkUrl":"Build/E1925b.framework.js.unityweb","codeUrl":"Build/E1925b.wasm.unityweb","dataUrl":"Build/E1925b.data.unityweb"};
   let failed = false, live = false, watchdog, last = -1;
   let restoreFetch = () => {};
 
@@ -162,12 +162,12 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   // them to the original loader as one stream, preserving Unity's built-in
   // progress and decompression. Only that one request is intercepted.
   function streamData() {
-    const parts = Object.entries({"Build/E1925.data.unityweb.part00":16777216,"Build/E1925.data.unityweb.part01":16777216,"Build/E1925.data.unityweb.part02":7176749});
+    const parts = Object.entries({"Build/E1925b.data.unityweb.part00":8388608,"Build/E1925b.data.unityweb.part01":8388608,"Build/E1925b.data.unityweb.part02":8388608,"Build/E1925b.data.unityweb.part03":8388608,"Build/E1925b.data.unityweb.part04":7176749});
     if (!parts.length) return;
     const original = window.fetch;
     const wanted = new URL(config.dataUrl, document.baseURI).href;
     const size = parts.reduce((sum, part) => sum + part[1], 0);
-    const version = '60C58F67563DAC0644465AF5E8D9F7E08D71BB881276B742275B74EE3759B16A'.slice(0,16);
+    const version = '2C9AAF001FB2558F072E07CD5E5A2AA8A627BCD4001A52B1D38BC0681CEA26B8'.slice(0,16);
     // Use normal HTTP caching for the versioned parts. Avoid duplicating the
     // complete data file in IndexedDB while it is also loading into WebAssembly.
     config.cacheControl = () => 'no-store';
@@ -208,7 +208,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
     window.fetch = route;
   }
   const loader = document.createElement('script');
-  loader.src = "Build/E1925.loader.js";
+  loader.src = "Build/E1925b.loader.js";
   loader.onerror = () => fail('Player script failed to load');
   loader.onload = async () => {
     if (failed) return;
