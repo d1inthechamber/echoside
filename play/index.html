@@ -7,7 +7,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <title>Play Into the Echoside</title>
-<link rel="icon" href="skull.webp">
+<meta name="apple-mobile-web-app-title" content="Echoside">
+<link rel="icon" type="image/webp" href="skull.webp">
+<link rel="apple-touch-icon" href="StreamingAssets/Ink/Skull19.png">
 <link rel="preload" as="image" href="midway.webp">
 <style>
 *{box-sizing:border-box}
@@ -90,7 +92,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   'use strict';
   const byId = id => document.getElementById(id);
   const canvas = byId('unity-canvas'), cover = byId('cover');
-  const config = {"arguments":[],"companyName":"d1theonly","productName":"Into the Echoside","productVersion":"1.9.24","streamingAssetsUrl":"StreamingAssets","fullscreenElementID":"unity-fullscreen-container","frameworkUrl":"Build/Web.framework.js.unityweb","codeUrl":"Build/Web.wasm.unityweb","dataUrl":"Build/Web.data.unityweb"};
+  const config = {"arguments":[],"companyName":"d1theonly","productName":"Into the Echoside","productVersion":"1.9.25","streamingAssetsUrl":"StreamingAssets","fullscreenElementID":"unity-fullscreen-container","frameworkUrl":"Build/E1925.framework.js.unityweb","codeUrl":"Build/E1925.wasm.unityweb","dataUrl":"Build/E1925.data.unityweb"};
   let failed = false, live = false, watchdog, last = -1;
   let restoreFetch = () => {};
 
@@ -160,12 +162,12 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   // them to the original loader as one stream, preserving Unity's built-in
   // progress and decompression. Only that one request is intercepted.
   function streamData() {
-    const parts = Object.entries({"Build/Web.data.unityweb.part00":16777216,"Build/Web.data.unityweb.part01":16777216,"Build/Web.data.unityweb.part02":7116194});
+    const parts = Object.entries({"Build/E1925.data.unityweb.part00":16777216,"Build/E1925.data.unityweb.part01":16777216,"Build/E1925.data.unityweb.part02":7176749});
     if (!parts.length) return;
     const original = window.fetch;
     const wanted = new URL(config.dataUrl, document.baseURI).href;
     const size = parts.reduce((sum, part) => sum + part[1], 0);
-    const version = '81DC418021C7E0344A1E2628338D9A1F3C491B325AC7F814E89B48795D7203BC'.slice(0,16);
+    const version = '60C58F67563DAC0644465AF5E8D9F7E08D71BB881276B742275B74EE3759B16A'.slice(0,16);
     // Use normal HTTP caching for the versioned parts. Avoid duplicating the
     // complete data file in IndexedDB while it is also loading into WebAssembly.
     config.cacheControl = () => 'no-store';
@@ -206,7 +208,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
     window.fetch = route;
   }
   const loader = document.createElement('script');
-  loader.src = "Build/Web.loader.js";
+  loader.src = "Build/E1925.loader.js";
   loader.onerror = () => fail('Player script failed to load');
   loader.onload = async () => {
     if (failed) return;
@@ -229,3 +231,4 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
 </script>
 </body>
 </html>
+
