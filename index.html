@@ -10,7 +10,9 @@
 <meta property="og:description" content="Play for free on Windows, Mac, Android or in your browser.">
 <meta property="og:image" content="https://d1inthechamber.github.io/echoside/poster.jpg">
 <meta property="og:url" content="https://d1inthechamber.github.io/echoside/">
-<link rel="icon" href="skull.webp">
+<meta name="apple-mobile-web-app-title" content="Echoside">
+<link rel="icon" type="image/webp" href="skull.webp">
+<link rel="apple-touch-icon" href="play/StreamingAssets/Ink/Skull19.png">
 <link rel="stylesheet" href="style.css?v=ports1">
 </head>
 <body>
@@ -27,9 +29,9 @@
         <a class="get" aria-label="Play in browser" data-system="web" href="play/"><svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" fill="currentColor"><path d="M6 3L21 12 6 21Z"/></svg><span>Play in browser</span></a>
         <p class="file">Free · No install · About 259 MB on first play</p>
         <span>Download</span>
-        <a id="get" aria-label="Download for Windows" data-system="win" href="https://github.com/d1inthechamber/echoside/releases/latest/download/IntoTheEchoside-Setup.exe" download="IntoTheEchoside-Setup.exe" data-info="Free · Windows 10+ · 64-bit · 369 MB · v1.9.24"><span>Windows</span></a>
-        <a aria-label="Download for Mac, preview ZIP" data-system="mac" href="https://github.com/d1inthechamber/echoside/releases/download/v1.9.24-ports.1/IntoTheEchoside-Mac.zip" download="IntoTheEchoside-Mac.zip" data-info="Preview · Intel &amp; Apple silicon · ZIP · 288 MB"><span>Mac</span></a>
-        <a aria-label="Download for Android, preview APK" data-system="android" href="https://github.com/d1inthechamber/echoside/releases/download/v1.9.24-ports.1/IntoTheEchoside-Android.apk" download="IntoTheEchoside-Android.apk" data-info="Preview · Android 8+ · ARM64 · APK · 276 MB"><span>Android</span></a>
+        <a id="get" aria-label="Download for Windows" data-system="win" href="https://github.com/d1inthechamber/echoside/releases/latest/download/IntoTheEchoside-Setup.exe" download="IntoTheEchoside-Setup.exe" data-info="Free · Windows 10+ · 64-bit · 368 MB · v1.9.25"><span>Windows</span></a>
+        <a aria-label="Download for Mac, preview ZIP" data-system="mac" href="https://github.com/d1inthechamber/echoside/releases/download/v1.9.25/IntoTheEchoside-Mac.zip" download="IntoTheEchoside-Mac.zip" data-info="Preview · Intel &amp; Apple silicon · ZIP · 289 MB"><span>Mac</span></a>
+        <a aria-label="Download for Android, preview APK" data-system="android" href="https://github.com/d1inthechamber/echoside/releases/download/v1.9.25/IntoTheEchoside-Android.apk" download="IntoTheEchoside-Android.apk" data-info="Preview · Android 8+ · ARM64 · APK · 277 MB"><span>Android</span></a>
       </div>
       <a id="watch" href="https://youtu.be/rceKQ4EK1WU" target="_blank" rel="noopener noreferrer" style="text-decoration:none">
         <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M15 11l10 7-10 7z"/></svg>
@@ -65,15 +67,15 @@
     </details>
     <details id="mobile"><summary>How do I play on my phone, tablet or Mac?</summary>
       <p><strong>iPhone and iPad</strong> · Open <a href="play/">Play in browser</a> in Safari, turn your device sideways and tap to start. The full game downloads about 259 MB. Use Wi-Fi and keep the game tab open.</p>
-      <p><strong>Android</strong> · Download the APK for a 64-bit ARM device running Android 8 or newer. Open the download to install. If your device blocks the install, use the browser version.</p>
+      <p><strong>Android</strong> · Download the APK for a 64-bit ARM device running Android 8 or newer. Open the download, then launch <strong>Echoside</strong> with the skull icon. Version 1.9.25 installs alongside the older preview and starts with fresh settings. It checks for updates when you open it. When a newer version appears, tap <strong>Download Update</strong> on the main menu, then open the downloaded APK to install it. If your device blocks the install, use the browser version.</p>
       <p><strong>Mac</strong> · The ZIP contains the app for Apple silicon and Intel Macs running macOS 12 or later. Unzip it and move Into the Echoside to Applications. Apple hasn’t notarized this preview. If macOS blocks it, choose <a href="play/">Play in browser</a>.</p>
-      <p>Mac, Android and browser play are in testing. On a touchscreen, tap a card to select it and hold a card in your hand to inspect it.</p>
+      <p>Mac, Android and browser play are in testing. Hold a card in your hand to inspect it. Tap a card for sale and swipe, or choose <strong>Prev</strong> and <strong>Next</strong> to compare cards. Select <strong>Buy</strong> under the card you want. If you can afford another card, you can keep browsing.</p>
     </details>
     <details><summary>Where should I start?</summary>
       <p>Choose <strong>Learn → Tutorial</strong> to play your first turn. Then choose <strong>Play vs AI</strong> to face one to three rivals. Choose <strong>Regular</strong> for the original deck or <strong>Expanded</strong> for 20 extra cards.</p>
     </details>
     <details><summary>How do I play with a friend online?</summary>
-      <p>For cross-platform play, use version 1.9.24 on both devices. Both players choose <strong>Multiplayer → Online Duel</strong>. One of you selects <strong>Host Private</strong> and shares the table code. The other selects <strong>Join by Code</strong> and enters it.</p>
+      <p>For cross-platform play, use version 1.9.25 on both devices. Both players choose <strong>Multiplayer → Online Duel</strong>. One of you selects <strong>Host Private</strong> and shares the table code. The other selects <strong>Join by Code</strong> and enters it.</p>
     </details>
     <details><summary>Can we play on the same Wi-Fi?</summary>
       <p>The Windows, Mac and Android apps include LAN for up to four players. In a browser, use Online Duel instead. Voice chat requires the installed game. Use the same game version and open <strong>Multiplayer</strong> on every device.</p>
@@ -91,7 +93,7 @@
 </dialog>
 <script>
 const get = document.querySelector('#get');
-if (location.protocol === 'file:') get.href = '../Download-1.9.24/IntoTheEchoside-Setup.exe';
+if (location.protocol === 'file:') get.href = '../Download-1.9.25/IntoTheEchoside-Setup.exe';
 const viewer = document.querySelector('#viewer'), still = viewer.querySelector('img');
 document.querySelectorAll('[data-shot]').forEach(b => b.onclick = () => {
   still.src = b.dataset.shot;
