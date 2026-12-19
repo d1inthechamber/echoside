@@ -11,6 +11,7 @@ Ink/Coffer19.png	3002637
 Ink/EpicSeal.png	39687
 Ink/FerrisWheel.png	2862588
 Ink/Hardware19.png	3284255
+Ink/Juggalo.png	2115319
 Ink/MidwayBoard.png	3149542
 Ink/MidwayClown.png	2702058
 Ink/MidwayReaper.png	2833282

@@ -73,7 +73,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   <div id="loading">
     <div id="label"><span id="status" role="status">Loading player</span><span id="percent">0%</span></div>
     <div id="rail" role="progressbar" aria-labelledby="status" aria-valuenow="0"><i id="ink"></i></div>
-    <p id="note">First visit · About 260 MB</p>
+    <p id="note">First visit · About 262 MB</p>
   </div>
   <section id="fallback" hidden role="alert">
     <img src="logo.webp" width="1200" height="462" alt="Into the Echoside">
@@ -92,7 +92,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   'use strict';
   const byId = id => document.getElementById(id);
   const canvas = byId('unity-canvas'), cover = byId('cover');
-  const config = {"arguments":[],"companyName":"d1theonly","productName":"Into the Echoside","productVersion":"1.9.25","streamingAssetsUrl":"StreamingAssets","fullscreenElementID":"unity-fullscreen-container","frameworkUrl":"Build/E1925b.framework.js.unityweb","codeUrl":"Build/E1925b.wasm.unityweb","dataUrl":"Build/E1925b.data.unityweb"};
+  const config = {"arguments":[],"companyName":"d1theonly","productName":"Into the Echoside","productVersion":"1.9.26","streamingAssetsUrl":"StreamingAssets","fullscreenElementID":"unity-fullscreen-container","frameworkUrl":"Build/E1926b.framework.js.unityweb","codeUrl":"Build/E1926b.wasm.unityweb","dataUrl":"Build/E1926b.data.unityweb"};
   let failed = false, live = false, watchdog, last = -1;
   let restoreFetch = () => {};
 
@@ -162,12 +162,12 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
   // them to the original loader as one stream, preserving Unity's built-in
   // progress and decompression. Only that one request is intercepted.
   function streamData() {
-    const parts = Object.entries({"Build/E1925b.data.unityweb.part00":8388608,"Build/E1925b.data.unityweb.part01":8388608,"Build/E1925b.data.unityweb.part02":8388608,"Build/E1925b.data.unityweb.part03":8388608,"Build/E1925b.data.unityweb.part04":7176749});
+    const parts = Object.entries({"Build/E1926b.data.unityweb.part00":8388608,"Build/E1926b.data.unityweb.part01":8388608,"Build/E1926b.data.unityweb.part02":8388608,"Build/E1926b.data.unityweb.part03":8388608,"Build/E1926b.data.unityweb.part04":7180456});
     if (!parts.length) return;
     const original = window.fetch;
     const wanted = new URL(config.dataUrl, document.baseURI).href;
     const size = parts.reduce((sum, part) => sum + part[1], 0);
-    const version = '2C9AAF001FB2558F072E07CD5E5A2AA8A627BCD4001A52B1D38BC0681CEA26B8'.slice(0,16);
+    const version = '5CC0E1C60FC8C59D92DAE7270FDD98F119CC4DF7F8542EAF48A9AAC5270AA001'.slice(0,16);
     // Use normal HTTP caching for the versioned parts. Avoid duplicating the
     // complete data file in IndexedDB while it is also loading into WebAssembly.
     config.cacheControl = () => 'no-store';
@@ -208,7 +208,7 @@ svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:2;stroke-l
     window.fetch = route;
   }
   const loader = document.createElement('script');
-  loader.src = "Build/E1925b.loader.js";
+  loader.src = "Build/E1926b.loader.js";
   loader.onerror = () => fail('Player script failed to load');
   loader.onload = async () => {
     if (failed) return;
