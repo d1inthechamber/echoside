@@ -1,1 +1,1 @@
-com.d1theonly.intotheechoside.game 1.9.26 10926
+com.d1theonly.intotheechoside.game 1.9.27 10927
